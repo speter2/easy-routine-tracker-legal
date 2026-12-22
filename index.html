@@ -91,8 +91,22 @@
     <li>
       <strong>Backups:</strong> Cloud auto-backup is disabled. You can optionally export your data
       to a local <code>.easyroutine</code> backup file (with optional password encryption) and store
-      or transfer it yourself. Data is only transferred automatically if you use Android's
-      device-to-device transfer when moving to a new phone.
+      or transfer it yourself, or turn on automatic encrypted backups (daily, weekly, or monthly)
+      saved to a folder you choose via Android's folder picker, with your backup password protected
+      locally using Android Keystore. Data is otherwise only transferred automatically if you use
+      Android's device-to-device transfer when moving to a new phone.
+    </li>
+    <li>
+      <strong>App Lock and Biometrics:</strong> If you enable App Lock, your 4&ndash;8 digit PIN is
+      stored locally on your device only in hashed form. Optional fingerprint or face unlock is
+      handled entirely by Android's built-in biometric system; Easy Routine Tracker never receives,
+      accesses, or stores any biometric data.
+    </li>
+    <li>
+      <strong>In-App Update Checks:</strong> Optional update checks (which you can turn off in
+      Settings) use Google Play's in-app update service solely to check whether a newer version of
+      the app is available. Easy Routine Tracker itself has no internet permission and never sends
+      your tasks, history, or personal data anywhere.
     </li>
   </ul>
 
@@ -105,7 +119,8 @@
   <h2>Data Deletion</h2>
   <p>
     You can delete all app data at any time by uninstalling Easy Routine Tracker or clearing the
-    app's storage in Android Settings.
+    app's storage in Android Settings. Any backup files you manually exported or saved to a
+    folder via automatic backups remain in that folder until you delete them yourself.
   </p>
 
   <h2>Contact</h2>
